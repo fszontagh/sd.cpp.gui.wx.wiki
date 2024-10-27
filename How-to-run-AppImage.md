@@ -43,10 +43,15 @@ Install exiv2
 
 Edit the /etc/nixos/configuration.nix
 Add the following lines:
-`programs.nix-ld.enable = true;`
-`programs.nix-ld.libraries  with pkgs; [`
- `exiv2`
-`]`
+
+```
+programs.nix-ld.enable = true;
+programs.nix-ld.libraries  with pkgs; [
+ exiv2
+]
+```
+
+
 
 Then run `nixos-rebuild switch`
 

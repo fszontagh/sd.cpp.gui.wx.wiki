@@ -13,7 +13,7 @@ These dependencies need to be installed for the GUI:
 
 For CPU computing (AVX, AVX2, AVX512), no extra packages required 
 
-### For CUDA backend: 
+### For CUDA backend
 #### Ubuntu 22
 On Ubuntu 22 there is only CUDA 11 from the default repos, so .deb files are compiled with CUDA 11
 

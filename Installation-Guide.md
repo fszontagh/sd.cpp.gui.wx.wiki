@@ -95,3 +95,5 @@ Upon startup, the main application searches for available backends (CPU/GPU). If
 To find out what paths's are used, please run the application, on the main screen, select the cube "About" icon:
 ![image](https://github.com/user-attachments/assets/015fa899-1fc6-45d3-9fb0-3c085212ade2)
 
+The application's app.log file is in the "Data folder"
+

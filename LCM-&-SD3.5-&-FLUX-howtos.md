@@ -14,3 +14,9 @@ For LCM, please see the following wiki page:
 
 All the parameters from the sd.cpp example (sd / sd.exe) are the same in the latest GUI
 
+
+
+
+***
+
+If you move the VAE (ae.safetensors), clip_l (clip_l.safetensors), t5xxl (t5xxl_fp16.safetensors) files into the VAE's directory, then the GUI will try to select it when a "Diffusion Model" selected on the text2image tab.

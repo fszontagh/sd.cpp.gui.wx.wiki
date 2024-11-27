@@ -33,3 +33,15 @@ Build the project with the following command:
 ### **Running the Application**
 
 After a successful build, you can test the application by running the `stablediffusiongui` binary.
+
+### Building AppImage
+
+For running AppImage on ArchLinux the fuse package must be installed:
+
+`pacman -S fuse`
+
+To build the AppImage, cmake need to download the AppImage script whitch is requies the _wget_ package to be installed.
+
+Then to generate the image, please run cmake build command with target 'AppImage': 
+
+`cmake --build . --target AppImage --config Release`

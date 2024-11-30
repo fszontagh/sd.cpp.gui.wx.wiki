@@ -21,7 +21,7 @@ You can use the following tags to define the filename structure:
 | `[height]`             | Image height in pixels                                                      |
 | `[mode]`               | Generation mode (e.g., txt2img, img2img, upscale)                           |
 | `[model]`              | Name of the model used                                                      |
-| `[model_sha256]`       | sh256 of the base model. _If the model is not hashed, it's an empty string_ |
+| `[model_sha256]`       | sha256 of the base model. _If the model is not hashed, it's an empty string_ |
 | `[steps]`              | Number of steps used to generate the image                                  |
 | `[steps_total]`        | Total steps used (including tiling steps)                                   |
 | `[cfg_scale]`          | CFG scale value used                                                        |

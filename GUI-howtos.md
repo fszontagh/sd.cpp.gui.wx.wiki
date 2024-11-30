@@ -1,30 +1,37 @@
-### Image output filename format
- From version 0.2.1 there is a new option in the Settings -> Diffusion. This setting allows to modify the generated images names. The following tags available: 
+# Image Output Filename Format
 
+Starting from version 0.2.1, a new setting is available under **Settings -&gt; Diffusion** that lets you customize the filenames of generated images (excluding the file extension).
 
-| TAG | REPLACEMENT |
-|--|--|
-| [year] | Current year |
-| [month] | Current month |
-|[day]| Current day |
-|[hours]| Hours |
-|[minutes] | Minutes|
-|[seconds] | Seconds
-|[unixtimestamp]| Current Unix Time Stamp|
-|[created_at]| The creation time in Unix Time Stamp|
-|[jobid] | The internal id of the job|
-|[seed]| The seed of the job (not the image if batched)|
-|[batch]| The number of images generated in one job|
-|[width]| The image's width in pixels|
-|[height]| The image's height in pixels|
-|[mode] | The mode of the generation (txtimg,img2img,upscale...)|
-|[model]| The display name of the used model|
-|[steps]| The number of the steps used to generate the image|
-|[steps_total] | The number of steps used to generate the image (+tiling steps)|
-|[cfg_scale] | The used CFG scale|
-|[denoising_strength]|Denoising strength|
+You can use the following tags to define the filename structure:
 
-If you add a directory separator character into the file name:
-`[mode]-[year]-[month]-[day]/[jobid]_[width]x[height]`
+| **Tag**                | **Description**                                   |
+| ---------------------- | ------------------------------------------------- |
+| `[year]`               | Current year                                      |
+| `[month]`              | Current month                                     |
+| `[day]`                | Current day                                       |
+| `[hours]`              | Hour of image creation                            |
+| `[minutes]`            | Minute of image creation                          |
+| `[seconds]`            | Second of image creation                          |
+| `[unixtimestamp]`      | Unix timestamp when the job finished              |
+| `[created_at]`         | Unix timestamp when the job was created           |
+| `[jobid]`              | Internal ID of the job                            |
+| `[seed]`               | Initial seed used for the generation              |
+| `[batch]`              | Number of images generated in a single job        |
+| `[width]`              | Image width in pixels                             |
+| `[height]`             | Image height in pixels                            |
+| `[mode]`               | Generation mode (e.g., txt2img, img2img, upscale) |
+| `[model]`              | Name of the model used                            |
+| `[steps]`              | Number of steps used to generate the image        |
+| `[steps_total]`        | Total steps used (including tiling steps)         |
+| `[cfg_scale]`          | CFG scale value used                              |
+| `[denoising_strength]` | Denoising strength applied                        |
 
-this directory will be created and the generated images will be placed into it. 
+### Example
+
+If you include a directory separator (`/`) in the filename, such as:\
+`[mode]-[year]-[month]-[day]/[jobid]_[width]x[height]`,\
+a corresponding directory will be created in the output folder, and the images will be saved within it.
+
+### Conflict Handling
+
+If a file with the same name already exists, the new image will be saved with a suffix in the format `_\<number>.ext` to avoid overwriting.

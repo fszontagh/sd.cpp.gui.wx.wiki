@@ -35,3 +35,7 @@ a corresponding directory will be created in the output folder, and the images w
 ### Conflict Handling
 
 If a file with the same name already exists, the new image will be saved with a suffix in the format `_\<number>.ext` to avoid overwriting.
+
+The default format is:
+
+`[mode]_[jobid]_[seed]_[width]x[height]`

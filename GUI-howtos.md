@@ -12,8 +12,9 @@ You can use the following tags to define the filename structure:
 | `[hours]`              | Hour of image creation                                                      |
 | `[minutes]`            | Minute of image creation                                                    |
 | `[seconds]`            | Second of image creation                                                    |
-| `[unixtimestamp]`      | Unix timestamp when the job finished                                        |
+| `[finished_at]`        | Unix timestamp when the job finished                                        |
 | `[created_at]`         | Unix timestamp when the job was created                                     |
+| `[updated_at]`         | Unix timestamp when the job was updated                                     |
 | `[jobid]`              | Internal ID of the job                                                      |
 | `[seed]`               | Initial seed used for the generation                                        |
 | `[batch]`              | Number of images generated in a single job                                  |

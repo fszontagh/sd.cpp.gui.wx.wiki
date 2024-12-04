@@ -43,3 +43,21 @@ If a file with the same name already exists, the new image will be saved with a 
 The default format is:
 
 `[mode]_[jobid]_[seed]_[width]x[height]`
+
+
+# Forcing a Specific Backend
+
+The GUI allows you to force the use of a specific Stable Diffusion C++ backend. These backends are compiled as separate shared libraries, and you can specify which one to load using the following parameters:
+
+| **Parameter** | **Backend**                |
+| ------------- | -------------------------- |
+| `-avx`        | `stable-diffusion_avx`     |
+| `-avx2`       | `stable-diffusion_avx2`    |
+| `-avx512`     | `stable-diffusion_avx512`  |
+| `-cuda`       | `stable-diffusion_cuda`    |
+| `-hipblas`    | `stable-diffusion_hipblas` |
+| `-vulkan`     | `stable-diffusion_vulkan`  |
+
+**Note:** Vulkan binaries are not currently built.
+
+You can also build a custom backend using Stable Diffusion C++. Ensure that the GUI version matches the corresponding `sd.cpp` version (based on the Git tag) before launching the GUI with your custom backend.

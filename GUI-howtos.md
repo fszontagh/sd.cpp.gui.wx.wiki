@@ -61,3 +61,33 @@ The GUI allows you to force the use of a specific Stable Diffusion C++ backend. 
 **Note:** Vulkan binaries are not currently built.
 
 You can also build a custom backend using Stable Diffusion C++. Ensure that the GUI version matches the corresponding `sd.cpp` version (based on the Git tag) before launching the GUI with your custom backend.
+
+# Prompt presets / styles
+
+Starting with version v0.2.3, prompt presets have been implemented using JSON format.  
+For predefined presets, you can utilize Fooocus presets, which are available [here](https://github.com/lllyasviel/Fooocus/tree/main/sdxl_styles)  
+
+In the GUI's [data folders](https://github.com/fszontagh/sd.cpp.gui.wx/wiki/Installation-Guide#application-paths), you’ll find a `prompt_templates` folder where these `.json` files can be placed.  
+If a preset includes the `{prompt}` tag, it will be replaced with the original prompt. If no `{prompt}` tag is present in the preset, the prompt will simply be appended to the preset.  
+
+In the job queue list, when a job's generation settings are reloaded into the GUI, only the original prompts will be loaded, excluding the preset.
+However, the full prompt (including the preset) will be saved in the metadata of the generated images.
+
+### Example of a json file structure
+
+```javascript
+[
+    {
+        "name": "sai-3d-model",
+        "prompt": "professional 3d model {prompt} . octane render, highly detailed, volumetric, dramatic lighting",
+        "negative_prompt": "ugly, deformed, noisy, low poly, blurry, painting"
+    },
+    {
+        "name": "sai-analog film",
+        "prompt": "analog film photo {prompt} . faded film, desaturated, 35mm photo, grainy, vignette, vintage, Kodachrome, Lomography, stained, highly detailed, found footage",
+        "egative_prompt": "painting, drawing, illustration, glitch, deformed, mutated, cross-eyed, ugly, disfigured"
+    }
+]
+```
+
+

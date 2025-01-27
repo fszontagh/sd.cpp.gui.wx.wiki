@@ -60,7 +60,7 @@ The GUI allows you to force the use of a specific Stable Diffusion C++ backend. 
 | `-hipblas`    | `stable-diffusion_hipblas` |
 | `-vulkan`     | `stable-diffusion_vulkan`  |
 
-**Note:** Vulkan binaries are not currently built.
+**Note:** Hipblas binaries are not released.
 
 You can also build a custom backend using Stable Diffusion C++. Ensure that the GUI version matches the corresponding `sd.cpp` version (based on the Git tag) before launching the GUI with your custom backend.
 

@@ -4,29 +4,31 @@ Starting from version 0.2.1, a new setting is available under **Settings -&gt; D
 
 You can use the following tags to define the filename structure:
 
-| **Tag**                | **Description**                                                             |
-| ---------------------- | --------------------------------------------------------------------------- |
-| `[year]`               | Current year                                                                |
-| `[month]`              | Current month                                                               |
-| `[day]`                | Current day                                                                 |
-| `[hours]`              | Hour of image creation                                                      |
-| `[minutes]`            | Minute of image creation                                                    |
-| `[seconds]`            | Second of image creation                                                    |
-| `[finished_at]`        | Unix timestamp when the job finished                                        |
-| `[created_at]`         | Unix timestamp when the job was created                                     |
-| `[updated_at]`         | Unix timestamp when the job was updated                                     |
-| `[jobid]`              | Internal ID of the job                                                      |
-| `[seed]`               | Initial seed used for the generation                                        |
-| `[batch]`              | Number of images generated in a single job                                  |
-| `[width]`              | Image width in pixels                                                       |
-| `[height]`             | Image height in pixels                                                      |
-| `[mode]`               | Generation mode (e.g., txt2img, img2img, upscale)                           |
-| `[model]`              | Name of the model used                                                      |
-| `[model_sha256]`       | sha256 of the base model. _If the model is not hashed, it's an empty string_ |
-| `[steps]`              | Number of steps used to generate the image                                  |
-| `[steps_total]`        | Total steps used (including tiling steps)                                   |
-| `[cfg_scale]`          | CFG scale value used                                                        |
-| `[denoising_strength]` | Denoising strength applied                                                  |
+| **Tag**                | **Description**                                                               |
+| ---------------------- | ----------------------------------------------------------------------------- |
+| `[year]`               | Current year                                                                  |
+| `[month]`              | Current month                                                                 |
+| `[day]`                | Current day                                                                   |
+| `[hours]`              | Hour of image creation                                                        |
+| `[minutes]`            | Minute of image creation                                                      |
+| `[seconds]`            | Second of image creation                                                      |
+| `[finished_at]`        | Unix timestamp when the job finished                                          |
+| `[created_at]`         | Unix timestamp when the job was created                                       |
+| `[updated_at]`         | Unix timestamp when the job was updated                                       |
+| `[jobid]`              | Internal ID of the job                                                        |
+| `[seed]`               | Initial seed used for the generation                                          |
+| `[batch]`              | Number of images generated in a single job                                    |
+| `[width]`              | Image width in pixels                                                         |
+| `[height]`             | Image height in pixels                                                        |
+| `[mode]`               | Generation mode (e.g., txt2img, img2img, upscale)                             |
+| `[model]`              | Name of the model used                                                        |
+| `[model_sha256]`       | sha256 of the base model. _If the model is not hashed, it's an empty string_  |
+| `[steps]`              | Number of steps used to generate the image                                    |
+| `[steps_total]`        | Total steps used (including tiling steps)                                     |
+| `[cfg_scale]`          | CFG scale value used                                                          |
+| `[denoising_strength]` | Denoising strength applied                                                    |
+| `[server_id]`          | The ID of the server where the job started _available from v0.2.5_, _empty if local_|
+| `[server_name]`        | The name of the server where job started _available from v0.2.5_, _empty if local_|
 
 ### Example
 

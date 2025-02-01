@@ -51,3 +51,17 @@ Upon connection, the server requests authentication from the client. If the clie
 ### Future Security Enhancements
 
 In upcoming releases, optional SSL/TLS encryption will be implemented to secure connections.
+
+# Configuration
+
+**After deploying** the server **and before start** the server, **please verifiy the initial configuration**. The initial config file is deployed by the installer, or available from [here](https://github.com/fszontagh/sd.cpp.gui.wx/blob/main/server/server-config-example.json).
+
+ The configuration file is a json file. If the json is invalid or some requied key is missing, the server will won't start. Comments are allowed in the configuration file, but the server don't keep it. 
+
+**Do not edit the server configuration file if the server already running. The server overwrites the config file at the stop sequence.** 
+
+If all initial parameters are configured, you can start the server. On first start, the server will generate a **server id** and the **authentication key**. 
+
+**The authentication key** is required to connect with the clients. Multple clients can use the same authentication key. 
+
+**The server id** is for identifying the server by the clients. If you plan to run multiple servers (for example using multiple HW devices on the same host), please verify if the server id is unique. One client can handle one server with the same server id. 

@@ -112,13 +112,25 @@ services:
     image: fszontagh/stablediffusiongui-server:main-vulkan
     container_name: stable-diffusion-vulkan
     restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
     environment:
       - DOWNLOAD_BASE_MODELS=True
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+      - NVIDIA_VISIBLE_DEVICES=all
+      - DISPLAY=localhost:0
     volumes:
-      - /path/to/sdguiserver/models:/app/models
-      - /path/to/sdguiserver/log:/app/log
-      - /path/to/sdguiserver/data:/app/data
+      - /media/fszontagh/STABLEDIFFUSION/sdguiserver/models:/app/models
+      - /media/fszontagh/STABLEDIFFUSION/sdguiserver/log:/app/log
+      - /media/fszontagh/STABLEDIFFUSION/sdguiserver/data:/app/data
     ports:
       - "8196:8191"
     entrypoint: ["/app/entrypoint.sh"]
+    runtime: nvidia
+
 ```

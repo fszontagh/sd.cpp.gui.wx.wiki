@@ -102,4 +102,23 @@ To add custom folder where the models are stored:
 
 If the server starts up, you can copy the auth key, then connecting with the GUI to it. 
 
+### Example _docker-compose.yml_:
 
+```yaml
+version: '3.8'
+
+services:
+  stable-diffusion-vulkan:
+    image: fszontagh/stablediffusiongui-server:main-vulkan
+    container_name: stable-diffusion-vulkan
+    restart: unless-stopped
+    environment:
+      - DOWNLOAD_BASE_MODELS=True
+    volumes:
+      - /path/to/sdguiserver/models:/app/models
+      - /path/to/sdguiserver/log:/app/log
+      - /path/to/sdguiserver/data:/app/data
+    ports:
+      - "8196:8191"
+    entrypoint: ["/app/entrypoint.sh"]
+```

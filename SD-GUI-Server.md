@@ -65,3 +65,41 @@ If all initial parameters are configured, you can start the server. On first sta
 **The authentication key** is required to connect with the clients. Multple clients can use the same authentication key. 
 
 **The server id** is for identifying the server by the clients. If you plan to run multiple servers (for example using multiple HW devices on the same host), please verify if the server id is unique. One client can handle one server with the same server id. 
+
+# Docker
+
+To pull the latest server image:
+
+docker run fszontagh/stablediffusiongui-server:latest-<backend>
+
+Where the backend target part is can be:
+- all
+- allcpu
+- allgpu
+- avx
+- avx2
+- avx512
+- cuda
+- vulkan
+
+**If you select a backend alias, eg.: all/allcpu/allgpu, you have to modify the '/app/config.json' inside the container to specify a valid backend name.**
+
+For the complete tag list, please visit the [docker hub](https://hub.docker.com/r/fszontagh/stablediffusiongui-server/tags)
+
+On the first start, the image will start to download [some base models](https://github.com/fszontagh/sd.cpp.gui.wx/blob/main/server/platforms/Docker/download_base_models.sh) 
+
+You can skip it with passing the _DOWNLOAD_BASE_MODELS_ environment variable to it:
+
+`docker run -it -e DOWNLOAD_BASE_MODELS=False -p 8191:8191 fszontagh/stablediffusiongui-server:tag`
+
+Here is an example to run the latest version with the default settings using vulkan backend: 
+
+`docker run -it -p 8191:8191 fszontagh/stablediffusiongui-server:latest-vulkan`
+
+To add custom folder where the models are stored:
+
+`docker run -it -p 8191:8191 -v /path/to/models:/app/models fszontagh/stablediffusiongui-server:latest-vulkan`
+
+If the server starts up, you can copy the auth key, then connecting with the GUI to it. 
+
+

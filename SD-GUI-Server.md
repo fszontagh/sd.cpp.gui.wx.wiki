@@ -109,7 +109,7 @@ version: '3.8'
 
 services:
   stable-diffusion-vulkan:
-    image: fszontagh/stablediffusiongui-server:main-vulkan
+    image: fszontagh/stablediffusiongui-server:latest-vulkan
     container_name: stable-diffusion-vulkan
     restart: unless-stopped
     deploy:

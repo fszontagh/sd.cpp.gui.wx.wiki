@@ -1,6 +1,7 @@
 ### Stable Diffusion GUI - CivitAi Integration
 
-Stable Diffusion GUI includes a **CivitAi integration** that lets you download Stable Diffusion models (checkpoints), .lora, and embeddings files directly from CivitAi. This feature makes it easier to access and manage various models within the app.
+Stable Diffusion GUI includes a **CivitAi integration** that lets you download Stable Diffusion models (checkpoints), loras, and embeddings files directly from CivitAi. This feature makes it easier to access and manage various models within the app.
+
 ![image](https://github.com/user-attachments/assets/6834e601-aff5-42ce-bb51-1212a66597a6)
 
 
@@ -27,4 +28,15 @@ Stable Diffusion GUI includes a **CivitAi integration** that lets you download S
 You can disable / enable this feature in the Settings -> CivitAi tab
 
 ![image](https://github.com/user-attachments/assets/8f9f166b-1e5e-4ddb-8da4-be64f0856414)
+
+### How to Obtain a [CivitAi.com](http://CivitAi.com) API Key?
+
+In the GUI, navigate to **Settings**, then select the **CivitAi** tab at the top. Follow the step-by-step instructions in the [CivitAi.com](http://CivitAi.com)[ Guide](https://education.civitai.com/civitais-guide-to-downloading-via-api/#step-by-step) to generate your CivitAI API key.
+
+### Why Do I Need a CivitAi API Key?
+
+Some models are restricted and can only be downloaded when the user is authenticated. These restrictions are set by the model's creator. To enable authentication, the GUI includes your API key in API requests.
+
+The API key is securely stored in the operating system's secret store.
+
 

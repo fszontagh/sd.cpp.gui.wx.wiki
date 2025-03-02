@@ -130,7 +130,6 @@ services:
       - /media/fszontagh/STABLEDIFFUSION/sdguiserver/data:/app/data
     ports:
       - "8196:8191"
-    entrypoint: ["/app/entrypoint.sh"]
     runtime: nvidia
 
 ```

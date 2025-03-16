@@ -1,0 +1,57 @@
+h2. Windows Supported GPU Architectures
+
+|_. Architecture |_. GPU Support |_. API |_. CUDA Version |_. Vulkan Version |
+| AVX | CPU (Intel, AMD) | N/A | N/A | N/A |
+| AVX2 | CPU (Intel, AMD) | N/A | N/A | N/A |
+| AVX512 | CPU (Intel Xeon, newer Intel CPUs) | N/A | N/A | N/A |
+| CUDA 52 | NVIDIA GTX 900 series (Maxwell) | CUDA | *12.x* | N/A |
+| CUDA 61 | NVIDIA GTX 10xx series (Pascal) | CUDA | *12.x* | N/A |
+| CUDA 75 | NVIDIA RTX 20xx series (Turing) | CUDA | *12.x* | N/A |
+| CUDA 86 | NVIDIA RTX 30xx series (Ampere) | CUDA | *12.x* | N/A |
+| CUDA 89 | NVIDIA RTX 40xx series (Ada Lovelace) | CUDA | *12.x* | N/A |
+| Vulkan 1.1+ | NVIDIA, AMD, Intel | Vulkan | N/A | *1.3+* |
+
+*Windows uses the latest stable CUDA 12.x version and Vulkan 1.3 support.*
+
+---
+
+h2. Ubuntu 22.04 Supported GPU Architectures
+
+|_. Architecture |_. GPU Support |_. API |_. CUDA Version |_. Vulkan Version |
+| AVX | CPU (Intel, AMD) | N/A | N/A | N/A |
+| AVX2 | CPU (Intel, AMD) | N/A | N/A | N/A |
+| AVX512 | CPU (Intel Xeon, newer Intel CPUs) | N/A | N/A | N/A |
+| CUDA 52 | NVIDIA GTX 900 series (Maxwell) | CUDA | *11.8* | N/A |
+| CUDA 61 | NVIDIA GTX 10xx series (Pascal) | CUDA | *11.8* | N/A |
+| CUDA 75 | NVIDIA RTX 20xx series (Turing) | CUDA | *11.8* | N/A |
+| CUDA 86 | NVIDIA RTX 30xx series (Ampere) | CUDA | *11.8* | N/A |
+| CUDA 89 | NVIDIA RTX 40xx series (Ada Lovelace) | CUDA | *11.8* | N/A |
+| Vulkan 1.1+ | NVIDIA, AMD, Intel | Vulkan | N/A | *OS-provided version* |
+
+*Ubuntu 22.04 uses CUDA 11.8 and the latest available Vulkan version from the OS.*
+
+---
+
+h2. Ubuntu 24.04 Supported GPU Architectures
+
+|_. Architecture |_. GPU Support |_. API |_. CUDA Version |_. Vulkan Version |
+| AVX | CPU (Intel, AMD) | N/A | N/A | N/A |
+| AVX2 | CPU (Intel, AMD) | N/A | N/A | N/A |
+| AVX512 | CPU (Intel Xeon, newer Intel CPUs) | N/A | N/A | N/A |
+| CUDA 52 | NVIDIA GTX 900 series (Maxwell) | CUDA | *12.x (OS current version)* | N/A |
+| CUDA 61 | NVIDIA GTX 10xx series (Pascal) | CUDA | *12.x (OS current version)* | N/A |
+| CUDA 75 | NVIDIA RTX 20xx series (Turing) | CUDA | *12.x (OS current version)* | N/A |
+| CUDA 86 | NVIDIA RTX 30xx series (Ampere) | CUDA | *12.x (OS current version)* | N/A |
+| CUDA 89 | NVIDIA RTX 40xx series (Ada Lovelace) | CUDA | *12.x (OS current version)* | N/A |
+| Vulkan 1.1+ | NVIDIA, AMD, Intel | Vulkan | N/A | *OS-provided version* |
+
+*Ubuntu 24.04 uses the latest available CUDA 12.x version and the OS-provided Vulkan version.*
+
+---
+
+h2. Summary
+
+* *Windows*: Uses *CUDA 12.x* (fixed version), Vulkan 1.3 support.
+* *Ubuntu 22.04*: Uses *CUDA 11.8*, Vulkan as provided by the OS.
+* *Ubuntu 24.04*: Uses *CUDA 12.x (OS current version)*, Vulkan as provided by the OS.
+
